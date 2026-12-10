@@ -1,0 +1,64 @@
+vex 1
+canvas 48 48
+
+linear g0 19.6331 43 19.6331 46
+    stop 0 #00000000
+    stop 0.5 #000000
+    stop 1 #00000000
+end
+radial g1 0 0 2.8228
+    stop 0 #000000
+    stop 1 #00000000
+end
+linear g2 24.8959 43.9551 24.8959 8.0233
+    stop 0 #A7A7A7
+    stop 1 #D1D1D1
+end
+linear g3 24 9.9363 24 42.8397
+    stop 0 #0000001E
+    stop 0.052034 #FFFFFF00
+    stop 0.964176 #FFFFFF28
+    stop 1 #FFFFFF64
+end
+linear g4 34.7099 8.1916 34.7099 43.8152
+    stop 0 #3333336F
+    stop 1 #4444448C
+end
+
+fill @g0
+opacity 0.3
+rect 6 43 36 3
+push
+matrix 1 0 0 0.51263 5.9264 44.4824
+fill @g1
+path
+    move 0.0736 -2.8915
+    cubic 0.0736 -2.8915 0.0736 2.9604 0.0736 2.9604
+    cubic -1.1673 2.9713 -2.9264 1.6492 -2.9264 0.034
+    cubic -2.9264 -1.5811 -1.5416 -2.8915 0.0736 -2.8915
+    close
+end
+pop
+push
+matrix 1 0 0 0.51263 42.0736 44.4824
+fill @g1
+path
+    move -0.0736 -2.8915
+    cubic -0.0736 -2.8915 -0.0736 2.9604 -0.0736 2.9604
+    cubic 1.1673 2.9713 2.9264 1.6492 2.9264 0.034
+    cubic 2.9264 -1.5811 1.5416 -2.8915 -0.0736 -2.8915
+    close
+end
+pop
+fill @g2
+opacity 1
+roundrect 4 9 40 35 2.5521
+fill none
+stroke @g3
+cap round
+join round
+opacity 0.65
+roundrect 4.5 9.5 39 34 2
+stroke @g4
+opacity 1
+roundrect 3.5 8.5 41 36 3

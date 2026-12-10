@@ -1,6 +1,6 @@
-# Rayquaza GVEC v1 Icon Aliases (standard XDG / elementary / Pantheon names)
+# Emerald VEX v1 Icon Aliases (standard XDG / elementary / Pantheon names)
 # Format: alias_name = "canonical_icon_name"
-# In GVP2 archives, alias entries share the exact same deduplicated payload_off
+# In VPK2 archives, alias entries share the exact same deduplicated payload_off
 # as their canonical target (zero duplicated payload bytes, O(log N) lookup).
 
 [symbolic]
